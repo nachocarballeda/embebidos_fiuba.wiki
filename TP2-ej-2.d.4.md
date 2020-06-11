@@ -1,4 +1,4 @@
-Para realizar las funciones de manejo básico de GPIOs requerida por el enunciado, bastaría con redefinir las provistas por la biblioteca `esp-idf` previamente analizadas [aquí](https://github.com/nachocarballeda/embebidos_fiuba/wiki/Analisis-biblioteca-esp-idf-para-el-manejo-de-GPIOs).
+Para realizar las funciones de manejo básico de GPIOs requerida por el enunciado, bastaría con realizar un alias a las provistas por la biblioteca `esp-idf` previamente analizadas [aquí](https://github.com/nachocarballeda/embebidos_fiuba/wiki/Analisis-biblioteca-esp-idf-para-el-manejo-de-GPIOs).
 
 Para configurar el GPIO como entrada o salida:
 ```c
