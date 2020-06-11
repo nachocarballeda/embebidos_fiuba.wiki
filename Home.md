@@ -6,6 +6,9 @@
 
 * [TP1-Puerta Corrediza](https://github.com/nachocarballeda/embebidos_fiuba/wiki/documentacion-puerta-corrediza)
 
+#### TP2 
+* [SCU & GPIO (2.d.i.1)](https://github.com/nachocarballeda/embebidos_fiuba/wiki/TP2-2.d.i.1)
+
 #### Tutoriales:
 
 * [Tutorial Yakindu](https://github.com/nachocarballeda/embebidos_fiuba/wiki/Tutorial-Instalacion-Yakindu)
