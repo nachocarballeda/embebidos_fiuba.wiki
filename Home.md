@@ -11,4 +11,5 @@
 #### TP2 
 * [Exportación de un programa dentro de Eclipse](https://github.com/nachocarballeda/embebidos_fiuba/wiki/TP2:-Tutorial-exportacion-de-programa)
 * [SCU & GPIO (2.d.i.1)](https://github.com/nachocarballeda/embebidos_fiuba/wiki/TP2-2.d.i.1)
+* [Analisis GPIO para plataforma ESP32 (esp-idf lib)](https://github.com/nachocarballeda/embebidos_fiuba/wiki/Analisis-biblioteca-esp-idf-para-el-manejo-de-GPIOs)
 * [Ejercicio 2.d.4 para plataforma ESP32](https://github.com/nachocarballeda/embebidos_fiuba/wiki/TP2-ej-2.d.4)
