@@ -1,4 +1,3 @@
-### Home:
 #### TP1
 ##### Documentacion de maquinas de estado:
 * [TP Final](https://github.com/nachocarballeda/embebidos_fiuba/blob/master/less_x_device/statechart_%26_doc/documentacion.md)
